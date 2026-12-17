@@ -1,0 +1,6 @@
+city,total_trips,total_revenue_eur,average_fare_eur,average_distance_km,average_duration_min
+Berlin,200521,4064901.48,20.27,6.44,20.17
+Munich,200344,4052630.01,20.23,6.43,20.1
+Cologne,199961,4045209.74,20.23,6.43,20.1
+Hamburg,199865,4046161.03,20.24,6.43,20.11
+Frankfurt,199309,4036923.83,20.25,6.44,20.16

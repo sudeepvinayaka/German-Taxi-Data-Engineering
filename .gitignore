@@ -1,0 +1,10 @@
+data/raw/*.csv
+data/processed/
+data/processed_parquet/
+data/analytics/
+__pycache__/
+*.pyc
+.env
+*.zip
+.venv*/
+docker-compose.backup.yml
