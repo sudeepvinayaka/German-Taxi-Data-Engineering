@@ -141,6 +141,7 @@ Generate four analytical reports:
 - Passenger Analysis
 
 ## Power BI Dashboard
+![German Taxi Power BI Dashboard](powerbi_dashboard.png)
 
 An interactive Power BI dashboard was developed to analyze taxi operations.
 
