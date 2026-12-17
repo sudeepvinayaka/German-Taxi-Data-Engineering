@@ -50,29 +50,15 @@ The dataset includes:
 
 ## Project Architecture
 
-```text
-Synthetic Taxi Data
-        |
-        v
-Python Data Generation
-        |
-        v
-Data Validation
-        |
-        v
-MinIO Raw Storage
-        |
-        v
-PySpark ETL Processing
-        |
-        v
-Parquet Storage
-        |
-        v
-Analytics Generation
-        |
-        v
-Power BI Dashboard
+```mermaid
+flowchart TD
+    A["Python Data Generation"] --> B["Data Validation"]
+    B --> C["MinIO - Raw CSV Storage"]
+    C --> D["PySpark ETL Processing"]
+    D --> E["MinIO - Processed Parquet"]
+    E --> F["Analytics Generation"]
+    F --> G["CSV Reports"]
+    G --> H["Power BI Dashboard"]
 ```
 
 ## Project Structure
